@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: serene-aarav-9662727a25-srv
+spec:
+  selector:
+    app: serene-aarav-9662727a25
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
